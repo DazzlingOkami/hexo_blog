@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- 由 Microsoft Visio, SVG Export 生成 绘图1.svg 页-1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="5.82887in" height="0.892771in"
+		viewBox="0 0 419.679 64.2795" xml:space="preserve" color-interpolation-filters="sRGB" class="st9">
+	<v:documentProperties v:langID="2052" v:metric="true" v:viewMarkup="false"/>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#156082;stroke:#0d4964;stroke-width:0.25}
+		.st2 {fill:#feffff;font-family:Calibri;font-size:0.833336em}
+		.st3 {font-family:宋体;font-size:1em}
+		.st4 {font-size:1em}
+		.st5 {marker-end:url(#mrkr4-17);stroke:#156082;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st6 {fill:#156082;fill-opacity:1;stroke:#156082;stroke-opacity:1;stroke-width:0.28409090909091}
+		.st7 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:7.2}
+		.st8 {fill:#115371;font-family:Calibri;font-size:0.666664em}
+		.st9 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr4-17" class="st6" v:arrowType="4" v:arrowSize="2" v:setback="7.04" refX="-7.04" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-3.52,-3.52) "/>
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>页-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<v:layer v:name="连接线" v:index="0"/>
+		<g id="shape1-1" v:mID="1" v:groupContext="shape" transform="translate(78.7371,-0.25)">
+			<title>矩形</title>
+			<desc>CH32V307 运行USB协议栈+DAP引擎</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="42.5197" cy="32.3898" width="85.04" height="63.7795"/>
+			<rect x="0" y="0.499999" width="85.0394" height="63.7795" class="st1"/>
+			<text x="21.23" y="22.08" class="st2" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>CH32V307<v:newlineChar/><tspan
+						x="9.29" dy="1.298em" class="st3">运行</tspan>USB<tspan class="st3">协议栈</tspan><tspan x="21.48" dy="1.331em"
+						class="st4">+DAP</tspan><tspan class="st3">引擎</tspan></text>		</g>
+		<g id="shape2-8" v:mID="2" v:groupContext="shape" transform="translate(245.086,-0.25)">
+			<title>矩形.2</title>
+			<desc>EF2M45 SWJ PHY</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="42.5197" cy="32.3898" width="85.04" height="63.7795"/>
+			<rect x="0" y="0.499999" width="85.0394" height="63.7795" class="st1"/>
+			<text x="25.9" y="29.39" class="st2" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>EF2M45<v:lf/><tspan
+						x="24.91" dy="1.2em" class="st4">SWJ PHY</tspan></text>		</g>
+		<g id="shape3-12" v:mID="3" v:groupContext="shape" v:layerMember="0" transform="translate(163.776,-25.0532)">
+			<title>动态连接线</title>
+			<desc>SWJ抽象原语</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="40.6548" cy="57.1929" width="55.16" height="18.6536"/>
+			<path d="M0 57.19 L74.27 57.19" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="17.9831" y="51.8681" width="45.3436" height="10.6501" class="st7"/>
+			<text x="17.98" y="59.86" class="st8" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>SWJ<tspan class="st3">抽象原语</tspan></text>		</g>
+		<g id="shape4-21" v:mID="4" v:groupContext="shape" v:layerMember="0" transform="translate(7.87096,-24.6988)">
+			<title>动态连接线.4</title>
+			<desc>USB2.0HS</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="35.4331" cy="57.1929" width="41.77" height="17.6036"/>
+			<path d="M0 57.55 L63.83 56.91" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="19.4586" y="52.3932" width="31.9491" height="9.59985" class="st7"/>
+			<text x="19.46" y="59.59" class="st8" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>USB2.0HS</text>		</g>
+		<g id="shape5-28" v:mID="5" v:groupContext="shape" v:layerMember="0" transform="translate(330.125,-25.1713)">
+			<title>动态连接线.5</title>
+			<desc>SWD/JTAG</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="40.8413" cy="57.1929" width="44.75" height="17.6036"/>
+			<path d="M0 57.31 L74.64 57.1" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="23.3766" y="52.3932" width="34.9297" height="9.59985" class="st7"/>
+			<text x="23.38" y="59.59" class="st8" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>SWD/JTAG</text>		</g>
+	</g>
+</svg>
